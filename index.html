@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Mindsets & Vendas | Aula Interativa</title>
+  <!-- Font Awesome 6 (Free CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Inter e Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navegação -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">
+        <i class="fas fa-chart-line"></i> 
+        <span>MindVenda</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Início</a>
+        <a href="#mindsets">Mindsets</a>
+        <a href="#aula-interativa">Aula Interativa</a>
+        <a href="#cta">Oferta</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Início</a>
+      <a href="#mindsets">Mindsets</a>
+      <a href="#aula-interativa">Aula Interativa</a>
+      <a href="#cta">Oferta</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">🔥 Método comprovado</span>
+          <h1>Domine os <span class="gradient-text">Mindsets</span> que Transformam Vendas</h1>
+          <p>Aprenda na prática como a mentalidade de crescimento, resiliência e foco no valor podem multiplicar seus resultados. Participe da aula interativa e aplique já!</p>
+          <div class="hero-buttons">
+            <a href="#aula-interativa" class="btn-primary"><i class="fas fa-play-circle"></i> Começar aula gratuita</a>
+            <a href="#mindsets" class="btn-outline">Explorar mindsets</a>
+          </div>
+          <div class="hero-stats">
+            <div><span>+5.000</span> alunos</div>
+            <div><span>98%</span> recomendam</div>
+            <div><span>4.9</span> ★★★★☆</div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://via.placeholder.com/500x400?text=Vendas+Mindset" alt="Ilustração vendas mindset">
+        </div>
+      </div>
+    </section>
+
+    <!-- Mindsets Section (Explicação teórica + cards) -->
+    <section id="mindsets" class="mindsets">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Fundamentos</span>
+          <h2>Os 3 Mindsets Essenciais para Vendas de Alto Impacto</h2>
+          <p>Mais do que técnica, vender é um jogo mental. Estes pilares mudam a forma como você enxerga cada negociação.</p>
+        </div>
+        <div class="mindsets-grid">
+          <div class="mindset-card">
+            <div class="mindset-icon"><i class="fas fa-seedling"></i></div>
+            <h3>Mindset de Crescimento</h3>
+            <p>Encare desafios como oportunidades. Cada "não" é um aprendizado. Vendedores com este perfil evoluem 3x mais rápido.</p>
+            <div class="mindset-tag">Caroline D. • Top performer</div>
+          </div>
+          <div class="mindset-card">
+            <div class="mindset-icon"><i class="fas fa-heart"></i></div>
+            <h3>Mentalidade de Valor</h3>
+            <p>Venda soluções, não produtos. Foque em transformar a vida do cliente. Quando o valor é percebido, o preço deixa de ser objeção.</p>
+            <div class="mindset-tag">Resultado: +40% conversão</div>
+          </div>
+          <div class="mindset-card">
+            <div class="mindset-icon"><i class="fas fa-dragon"></i></div>
+            <h3>Resiliência & Adaptabilidade</h3>
+            <p>O mercado muda, o cliente muda. Vendedores resilientes se antecipam, escutam ativamente e ajustam a rota sem perder o foco.</p>
+            <div class="mindset-tag">Superação de metas</div>
+          </div>
+        </div>
+        <div class="mindset-quote">
+          <i class="fas fa-quote-left"></i> “Vender é transferir entusiasmo. Seu mindset define sua energia, e sua energia atrai ou afasta clientes.”
+        </div>
+      </div>
+    </section>
+
+    <!-- Aula Interativa de Vendas (gamificada / passo a passo) -->
+    <section id="aula-interativa" class="interactive-class">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Aula prática</span>
+          <h2>🎯 Aula Interativa: Do Lead ao Fechamento</h2>
+          <p>Simule uma situação real de vendas e tome decisões baseadas nos mindsets que aprendeu.</p>
+        </div>
+
+        <div class="class-container">
+          <!-- Progresso -->
+          <div class="progress-wrapper">
+            <div class="progress-info">
+              <span><i class="fas fa-rocket"></i> Seu progresso</span>
+              <span id="stepCounter">Etapa 1 de 4</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-fill" id="progressFill" style="width: 25%;"></div>
+            </div>
+          </div>
+
+          <!-- Área principal do card interativo -->
+          <div class="class-card" id="classCard">
+            <!-- conteúdo dinâmico via JS -->
+          </div>
+
+          <!-- Botões de navegação + reiniciar -->
+          <div class="class-controls">
+            <button class="btn-nav" id="prevBtn" disabled><i class="fas fa-arrow-left"></i> Anterior</button>
+            <button class="btn-nav" id="nextBtn">Próximo <i class="fas fa-arrow-right"></i></button>
+            <button class="btn-restart" id="restartBtn"><i class="fas fa-sync-alt"></i> Recomeçar aula</button>
+          </div>
+
+          <!-- Feedback / Resultado final aparecerá aqui -->
+          <div class="final-feedback" id="finalFeedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action / Oferta de curso ou consultoria -->
+    <section id="cta" class="cta-section">
+      <div class="container cta-container">
+        <div class="cta-content">
+          <h2>Quer dominar esses mindsets e <span class="gradient-text">vender mais todos os meses?</span></h2>
+          <p>Adquira o treinamento completo com simulações avançadas, material exclusivo e comunidade de alunos de alta performance.</p>
+          <ul class="cta-list">
+            <li><i class="fas fa-check-circle"></i> 8 módulos sobre psicologia de vendas</li>
+            <li><i class="fas fa-check-circle"></i> Simulador de objeções em tempo real</li>
+            <li><i class="fas fa-check-circle"></i> Certificado e acesso vitalício</li>
+          </ul>
+          <div class="price-box">
+            <span class="old-price">R$ 497,00</span>
+            <span class="new-price">R$ 197,00</span>
+            <span class="installment">ou 12x de R$ 19,70</span>
+          </div>
+          <button class="btn-cta" id="buyButton"><i class="fas fa-shopping-cart"></i> Garantir minha vaga agora</button>
+          <p class="secure-text"><i class="fas fa-lock"></i> Compra 100% segura · Garantia de 7 dias</p>
+        </div>
+        <div class="cta-image">
+          <img src="https://via.placeholder.com/400x300?text=Oferta+Exclusiva" alt="Oferta">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <i class="fas fa-chart-line"></i> MindVenda
+        <p>Educação que transforma resultados.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Sobre</a>
+        <a href="#">Termos de uso</a>
+        <a href="#">Privacidade</a>
+        <a href="#">Suporte</a>
+      </div>
+      <div class="footer-social">
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2025 MindVenda - Todos os direitos reservados. Aula interativa desenvolvida para fins educacionais.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
